@@ -1,0 +1,137 @@
+.truck-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 20px;
+}
+.license-plate-header {
+  color: #FF5722 !important;
+  font-weight: bold !important;
+}
+.truck-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-right: 20px;
+}
+
+.search-and-filter {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-form {
+  flex: 1;
+  min-width: 200px;
+}
+
+.truck-content {
+  margin-top: 20px;
+  padding: 20px;
+  flex: 1;
+  transition: margin-left 0.3s ease;
+}
+
+.truck-content.expanded {
+  margin-left: 256px;
+}
+
+.truck-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 10px 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.loading-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .truck-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .search-and-filter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .filter-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .search-form {
+    width: 100%;
+  }
+  
+  .truck-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .truck-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .pagination-controls {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+
+.truck-form-modal .modal-content {
+  max-width: 800px;
+}
+
+.truck-form-modal .form-container {
+  display: flex;
+  gap: 20px;
+}
+
+.truck-form-modal .image-upload-container {
+  width: 300px;
+  height: 200px;
+}
+
+@media (max-width: 768px) {
+  .truck-form-modal .form-container {
+    flex-direction: column;
+  }
+  
+  .truck-form-modal .image-upload-container {
+    width: 100%;
+    margin-top: 20px;
+  }
+}

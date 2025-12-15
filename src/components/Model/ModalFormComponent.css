@@ -1,0 +1,294 @@
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease forwards;
+    margin-top: 20px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    width: 500px;
+    max-width: 500px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    position: relative;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+    max-height: 80vh; 
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    max-height: calc(80vh - 100px); 
+    padding-right: 10px; 
+}
+
+.close-button {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #888;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover {
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    margin-bottom: 6px;
+    height: 44px;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.form-group textarea {
+    height: auto;
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1976d2;
+    outline: none;
+    box-shadow: 0 0 8px rgba(25, 118, 210, 0.3);
+}
+
+.form-group input.error,
+.form-group select.error,
+.form-group textarea.error {
+    border-color: #d32f2f;
+}
+
+.error-message {
+    color: #d32f2f;
+    font-size: 0.85rem;
+    margin-top: 6px;
+    display: block;
+    font-weight: 500;
+}
+
+.submit-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 40px;
+    padding: 14px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: 400;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+    background-color: #115293;
+}
+
+.submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.image-upload-container {
+    width: 220px;
+    height: 220px;
+    border: 2px dashed #bbb;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    margin-top: 30px;
+    margin-left: 60px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fafafa;
+}
+
+.image-upload-container:hover {
+    border-color: #1976d2;
+    box-shadow: 0 6px 14px rgba(25, 118, 210, 0.3);
+}
+
+.add-image-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #1976d2;
+    font-weight: 600;
+    font-size: 14px;
+    user-select: none;
+    gap: 6px;
+}
+
+.preview-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.preview-image:hover {
+    transform: scale(1.05);
+}
+
+.hidden-file-input {
+    display: none;
+}
+
+.description-style {
+    margin-bottom: 6px;
+    height: auto;
+    min-height: 80px;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.multi-select-container {
+    position: relative;
+}
+
+.modal-overlay .modal-content .form-group select.select-style {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.modal-overlay .modal-content .form-group select.select-style option {
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+    white-space: normal;
+}
+
+.modal-overlay .modal-content .form-group select.select-style option:hover {
+    background-color: #f5f5f5;
+}
+
+.modal-overlay .modal-content .multi-select-container {
+    position: relative;
+}
+
+
+.select-style[multiple] {
+    height: auto;
+    min-height: 120px;
+}
+
+.select-style:focus {
+    border-color: #1976d2;
+    outline: none;
+    box-shadow: 0 0 8px rgba(25, 118, 210, 0.3);
+}
+
+.modal-overlay .modal-content .multi-select-container select {
+    min-height: 120px;
+}
+
+.modal-overlay .modal-content .select-hint {
+    font-size: 0.75rem;
+    color: #666;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+
+.modal-overlay .modal-content .option-chip-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 8px;
+}
+
+
+.modal-overlay .modal-content .option-description {
+    font-size: 0.75rem;
+    color: #666;
+    white-space: normal;
+    line-height: 1.2;
+    display: block;
+    margin-top: 4px;
+}
+.form-group {
+    border :none;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.checkbox-group-container {
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 8px;
+    max-height: 220px;
+    overflow-y: auto;
+    background-color: #fafafa;
+}
+
+.checkbox-group-container .MuiFormGroup-root {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 5px;
+    margin-bottom: 12px;
+}
+
+.checkbox-group-container .MuiPagination-root {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}

@@ -1,0 +1,37 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.metrics-section {
+    width: 100%;
+    overflow-x: auto; 
+}
+
+.content-section {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+
+@media (max-width: 768px) {
+    .content-section {
+        flex-direction: column;
+    }
+
+    .orders-summary,
+    .number-of-areas {
+        width: 100%;
+    }
+}
+
+
+.orders-summary,
+.number-of-areas {
+    flex: 1;
+    min-width: 300px; 
+}

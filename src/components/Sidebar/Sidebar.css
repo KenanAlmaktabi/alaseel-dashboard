@@ -1,0 +1,14 @@
+
+.menu-style{
+ 
+  margin: 0 8px;
+  color: rgba(148, 147, 147,0.9);
+}
+.text-style {
+  font-size: '0.1rem';
+      flex-grow: 0;
+}
+
+.text-style .MuiListItemText-root {
+  font-size: 10px !important;
+}
