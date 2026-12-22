@@ -57,7 +57,7 @@ It brings different management processes together in one place, allowing adminis
 
 ### Sign In
 <p align="center">
-  <img src="./screenshots/shot-1.jpg" width="80%" alt="Sign In" />
+  <img src="[./screenshots/shot-1.jpg](https://github.com/KenanAlmaktabi/alaseel-dashboard/blob/main/screenshots/shot-1.jpg)" width="80%" alt="Sign In" />
 </p>
 
 ### Dashboard Overview
