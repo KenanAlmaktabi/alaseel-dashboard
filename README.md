@@ -55,10 +55,63 @@ It brings different management processes together in one place, allowing adminis
 
 ## Screenshots
 
-Screenshots of the dashboard will be added here to demonstrate its main modules and functionalities.
+### Sign In
+<p align="center">
+  <img src="./screenshots/shot-1.jpg" width="80%" alt="Sign In" />
+</p>
 
-<!-- Add your screenshots below -->
+### Dashboard Overview
+<p align="center">
+  <img src="./screenshots/shot-2.jpg" width="48%" alt="Dashboard Overview" />
+  <img src="./screenshots/shot-3.jpg" width="48%" alt="Dashboard Overview" />
+</p>
 
+### Products Management
+<p align="center">
+  <img src="./screenshots/shot-4.jpg" width="48%" alt="Products Management" />
+  <img src="./screenshots/shot-5.jpg" width="48%" alt="Products Management" />
+  <img src="./screenshots/shot-6.jpg" width="48%" alt="Products Management" />
+  <img src="./screenshots/shot-7.jpg" width="48%" alt="Products Management" />
+</p>
+
+### Employees & Stores Management
+<p align="center">
+  <img src="./screenshots/shot-8.jpg" width="48%" alt="Employees Management" />
+  <img src="./screenshots/shot-9.jpg" width="48%" alt="Employees Management" />
+  <img src="./screenshots/shot-10.jpg" width="48%" alt="Stores Management" />
+  <img src="./screenshots/shot-11.jpg" width="48%" alt="Stores Management" />
+</p>
+
+### Trucks, Clusters & Areas Management
+<p align="center">
+  <img src="./screenshots/shot-12.jpg" width="48%" alt="Trucks Management" />
+  <img src="./screenshots/shot-13.jpg" width="48%" alt="Clusters Management" />
+  <img src="./screenshots/shot-14.jpg" width="48%" alt="Areas Management" />
+</p>
+
+### Offers, Points & Coupons Management
+<p align="center">
+  <img src="./screenshots/shot-15.jpg" width="48%" alt="Offers Management" />
+  <img src="./screenshots/shot-16.jpg" width="48%" alt="Points Management" />
+  <img src="./screenshots/shot-17.jpg" width="48%" alt="Coupons Management" />
+</p>
+
+### Sliders Management
+<p align="center">
+  <img src="./screenshots/shot-18.jpg" width="80%" alt="Sliders Management" />
+</p>
+
+### Orders Management
+<p align="center">
+  <img src="./screenshots/shot-19.png" width="80%" alt="Orders Management" />
+</p>
+
+### Drivers & Sales Representatives Reports
+<p align="center">
+  <img src="./screenshots/shot-20.jpg" width="48%" alt="Drivers Reports" />
+  <img src="./screenshots/shot-21.jpg" width="48%" alt="Sales Representatives Reports" />
+  <img src="./screenshots/shot-22.jpg" width="48%" alt="Visiting Reports" />
+</p>
 ## Getting Started
 
 ### Prerequisites
