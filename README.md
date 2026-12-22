@@ -112,6 +112,7 @@ It brings different management processes together in one place, allowing adminis
   <img src="./screenshots/shot-21.jpg" width="48%" alt="Sales Representatives Reports" />
   <img src="./screenshots/shot-22.jpg" width="48%" alt="Visiting Reports" />
 </p>
+
 ## Getting Started
 
 ### Prerequisites
