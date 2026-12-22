@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+# Al-Aseel Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive web-based management dashboard developed for **Al-Aseel Cleaning Products Company** to manage, monitor, and organize its business operations through a centralized platform.
 
-## Available Scripts
+The dashboard provides administrators with tools to manage company resources, sales representatives, drivers, customer stores, orders, delivery operations, promotional campaigns, and business reports.
 
-In the project directory, you can run:
+## Overview
 
-### `npm start`
+The Al-Aseel Dashboard was designed to simplify daily business operations and provide better control over the company's sales and distribution activities.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+It brings different management processes together in one place, allowing administrators to manage company data, track field operations, monitor orders, and analyze performance.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+### 1. User and Team Management
+- Manage administrators.
+- Manage sales representatives.
+- Manage drivers.
+- Manage customer stores (clients).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 2. Products and Categories Management
+- Create, update, and manage product categories.
+- Manage company products.
+- Organize products and related information.
 
-### `npm run build`
+### 3. Geographical and Distribution Management
+- Manage regions and areas.
+- Organize regions into clusters.
+- Manage sales and delivery tracks.
+- Assign and organize operational locations.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 4. Orders Management
+- View and monitor customer orders.
+- Accept or reject orders.
+- Follow order information and statuses.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 5. Marketing and Promotions
+- Manage promotional offers.
+- Manage dashboard sliders and banners.
+- Manage customer points.
+- Manage rewards and sell-off programs.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 6. Reports and Analytics
+- View charts and statistics related to orders.
+- Monitor sales representatives' visits.
+- View driver delivery trip reports.
+- Track field activities and operational performance.
 
-### `npm run eject`
+## Technologies Used
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **React.js** – Building the user interface and dashboard components.
+- **JavaScript** – Application logic and functionality.
+- **CSS** – Styling and responsive user interface design.
+- **Create React App** – Project setup and development environment.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Screenshots
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Screenshots of the dashboard will be added here to demonstrate its main modules and functionalities.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+<!-- Add your screenshots below -->
 
-## Learn More
+## Getting Started
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Prerequisites
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Make sure you have the following installed:
 
-### Code Splitting
+- Node.js
+- npm
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Installation
 
-### Analyzing the Bundle Size
+1. Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   ```bash
+   git clone https://github.com/KenanAlmaktabi/alaseel-dashboard.git
+   ```
 
-### Making a Progressive Web App
+2. Navigate to the project directory:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+   ```bash
+   cd alaseel-dashboard
+   ```
 
-### Advanced Configuration
+3. Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   ```bash
+   npm install
+   ```
 
-### Deployment
+4. Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   ```bash
+   npm start
+   ```
 
-### `npm run build` fails to minify
+5. Open your browser and visit:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+   ```text
+   http://localhost:3000
+   ```
+
+## Project Repository
+
+[Al-Aseel Dashboard – GitHub](https://github.com/KenanAlmaktabi/alaseel-dashboard)
+
+---
+
+**Al-Aseel Dashboard**  
+A centralized solution for managing sales, distribution, and business operations.
